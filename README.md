@@ -197,6 +197,11 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/nereherrman">@𝐧𝐞𝐫𝐞𝐡𝐞𝐫𝐫𝐦𝐚𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐞𝐠𝐨𝐫! [𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]
 
+$\\text{\\color{#65428A}{✮}}$ <a href="https://github.com/literallyharkness" style="color: #8057A8;">@𝐥𝐢𝐭𝐞𝐫𝐚𝐥𝐥𝐲𝐡𝐚𝐫𝐤𝐧𝐞𝐬𝐬</a> $\\text{\\color{#8057A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#A17BC4}{𝐀𝐠𝐚𝐭𝐡𝐚 𝐇𝐚𝐫𝐤𝐧𝐞𝐬𝐬!}}$ $\\text{\\color{#C4A9DF}{[𝐌𝐚𝐫𝐯𝐞𝐥]}}$
+
+
+$\\text{\\color{#397B9E}{꒰ 🧋 ꒱}}$ <a href="https://github.com/ayatosbathwater" style="color: #59A9A0;">@𝐚𝐲𝐚𝐭𝐨𝐬𝐛𝐚𝐭𝐡𝐰𝐚𝐭𝐞𝐫</a> $\\text{\\color{#59A9A0}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#83C68A}{𝐊𝐚𝐦𝐢𝐬𝐚𝐭𝐨 𝐀𝐲𝐚𝐭𝐨!}}$ $\\text{\\color{#A5D69B}{[𝐆𝐞𝐧𝐬𝐡𝐢𝐧 𝐈𝐦𝐩𝐚𝐜𝐭]}}$
+
 $\text{\color{#0818A8}{✮}}$ <a href="https://github.com/lacette">@𝐥𝐚𝐜𝐞𝐭𝐭𝐞</a> $\text{\color{#0818A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐢𝐬𝐭𝐞𝐫 𝐅𝐚𝐧𝐭𝐚𝐬𝐭𝐢𝐜! [𝐌𝐚𝐫𝐯𝐞𝐥]}}$
 
 $\text{\color{#3979D8}{✮}}$ <a href="https://github.com/theresonatingpulse" style="color: #A9D5F5;">@𝐭𝐡𝐞𝐫𝐞𝐬𝐨𝐧𝐚𝐭𝐢𝐧𝐠𝐩𝐮𝐥𝐬𝐞</a> $\text{\color{#3979D8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#78B5E8}{𝐂𝐨𝐨𝐥𝐞𝐫 𝐁𝐨𝐨𝐦𝐛𝐨𝐱}}$ $\text{\color{#DCEEFF}{! [𝐏𝐇𝐈𝐆𝐇𝐓𝐈𝐍𝐆!]}}$
