@@ -336,9 +336,6 @@ $\text{\color{#6495ED}{✮}}$ <a href="https://github.com/AstroXDazzle" style="c
 
 <img width="70" height="100" src="https://pzwiki.net/w/images/a/ae/SpiffoPanic.png?20260523070738" /> <img height="70" width="300" src="https://file.garden/ZroW4OcqSGtS0a5j/Untitled299.png" />
 
-$\text{\color{#c7b360}{†}}$ <a href="https://github.com/hwobae" style="color: #c7b360;">@𝐡𝐰𝐨𝐛𝐚𝐞</a> $\text{\color{#c7b360}{𝐢𝐬} \color{#a98f5c}{𝐊𝐧𝐨𝐱} \color{#8b6b6b}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#775575}{𝐇𝐰𝐨𝐚𝐫𝐚𝐧𝐠!} \color{#642e86}{[𝐓𝐄𝐊𝐊𝐄𝐍]}}$ <br>
-$\text{\color{#c7b360}{𝐀𝐧𝐝} \color{#a98f5c}{𝐇𝐞𝐚𝐝𝐥𝐞𝐬𝐬} \color{#8b6b6b}{+} \color{#775575}{𝐇𝐞𝐚𝐫𝐭𝐬/𝐖𝐢𝐫𝐞𝐬} \color{#642e86}{𝐛𝐲 𝐃𝐞𝐟𝐭𝐨𝐧𝐞𝐬!}}$
-
 $\text{\color{#a10000}{꒰ ♈︎ ꒱}}$ <a href="https://github.com/spikedfist" style="color: #a10000;">@𝚜𝚙𝚒𝚔𝚎𝚍𝚏𝚒𝚜𝚝</a> $\text{\color{#a10000}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝙰𝚛𝚊𝚍𝚒𝚊 𝙼𝚎𝚐𝚒𝚍𝚘!}}$ <br>
 $\text{\color{#a10000}{[𝙷𝚘𝚖𝚎𝚜𝚝𝚞𝚌𝚔]}}$
 
