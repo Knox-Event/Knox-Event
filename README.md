@@ -21,7 +21,7 @@ November 25th. <br>
 - *We're busy* with exams **this week**, so We won't immediately update the nom list pretty quickly! Thx for your patience. ⊂⁠(⁠◉⁠‿⁠◉⁠)⁠つ
   - We will be *updating* during **weekends**!
 
-— hwobae <br>
+— spiffo <br>
 
 ![](https://adriansblinkiecollection.neocities.org/k16.gif)
 
