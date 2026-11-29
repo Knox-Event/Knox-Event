@@ -112,20 +112,6 @@ $\text{\color{#4d7c00}{nomination removal or others.}}$ ![](https://file.garden/
 $\text{\color{#4d7c00}{If there are any duplicates that was added in the}}$<br>
                 $\text{\color{#4d7c00}{         list, do tell me in the  atabook, incase I overlooked.}}$ ![](https://file.garden/ZroW4OcqSGtS0a5j/50e1276b.gif)  <br>
 
-<table align="left" width="40%">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/hwobae">
-        <img src="https://file.garden/ZroW4OcqSGtS0a5j/Untitled300.png" width="140">
-      </a>
-      <br>
-      <a href="https://github.com/hwobae">
-        <img src="https://file.garden/ZroW4OcqSGtS0a5j/Umaybe.png" width="140">
-      </a>
-    </td>
-  </tr>
-</table> <br>
-
 <br>
 
 $\text{\color{#4d7c00}{The nomination list are updated regularly , do not}}$<br>
