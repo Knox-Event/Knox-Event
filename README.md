@@ -42,7 +42,7 @@ spiffo img source in <a href="https://pzwiki.net/wiki/Category:Spiffo_images">he
 <table align="center" width="40%">
   <tr>
     <td align="center">
-        <img src="https://pzwiki.net/w/images/2/21/SpiffoSkipping.png" height="150" width="150">
+        <img src="https://pzwiki.net/w/images/c/c7/SpiffoMascot_Winter.jpg" width="150">
       </a>
     </td>
   </tr>
