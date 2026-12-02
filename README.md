@@ -8,7 +8,7 @@
 
 <div align="left">
 
-![](https://adriansblinkiecollection.neocities.org/k10.gif) <br>
+![](https://64.media.tumblr.com/9293a65a2952eb1fbfad1a24bee0f3ae/af4bfaca24e7d54f-be/s1280x1920/94fc27c106ed711e5473fe5455da6236418ba320.gifv) <br>
 
 Knox Event Update Log: <br>
 
@@ -20,7 +20,7 @@ December 2nd. <br>
 
 — spiffo <br>
 
-![](https://adriansblinkiecollection.neocities.org/k16.gif)
+![](https://64.media.tumblr.com/f73c0a6c1a5fdce1f0428e696cec2380/af4bfaca24e7d54f-f4/s250x400/a9fa22d38a007da4bc710d976f5fa3a52b536844.gifv)
 
 <br>
 
@@ -56,6 +56,12 @@ $\text{\color{#D4550F}{about}} \qquad \qquad \text{\color{#CF500E}{to}}$
 $\text{\color{#CA4B0D}{die}} \quad \quad \text{\color{#C6470C}{- miserable}}$
 $\text{\color{#8a3e15}{and}} \qquad \qquad \text{\color{#8a3e15}{alone! ”}} \quad \text{\color{#8a3e15}{— Spiffo}}$
 $\text{\color{#8a3e15}{the Raccoon}}$
+
+</p>
+
+<p align="center"
+
+![](https://64.media.tumblr.com/ca9d09540d74900d3fab096d0d5eee3c/f3c2e16d35740d46-9d/s640x960/11554de9ceb7c1cadb112ab664455e49006a3662.gifv)
 
 </p>
 
@@ -120,6 +126,12 @@ $\text{\color{#4d7c00}{The nomination list are updated regularly , do not}}$<br>
 
 <br>
 
+<p align="center"
+
+![](https://64.media.tumblr.com/82c1b55dda65a534b690acc2f4e070c5/f3c2e16d35740d46-68/s640x960/1a76e0daadbab9a69182a47b68e29a4c1089a2e5.gifv)
+
+</p>
+
 <div align="left">
 
 <br> <img width="80" height="100" src="https://pzwiki.net/w/images/2/2a/Spiffoguard_transparent1.png?20240626215029" /> <img height="70" width="200" src="https://file.garden/ZroW4OcqSGtS0a5j/Untitled294.png" />
@@ -164,6 +176,8 @@ $\text{\color{#4d7c00}{e.g tcoaal if not obvious.}}$<br>
 <img width="100" height="100" src="https://pzwiki.net/w/images/d/d8/SpiffoSurvivor.png?20240630220541" /> <img height="70" width="300" src="https://file.garden/ZroW4OcqSGtS0a5j/Untitled296_20261029190822.png" /> <br>
 
 ![Survivors](https://file.garden/ZroW4OcqSGtS0a5j/7h3097.gif) <br>
+
+![](https://64.media.tumblr.com/c7e5240a67207e76bf5550a9b49f4a37/89f153b6ca9df4f8-d3/s100x200/95167779ad16e1d819a492d05cf6abad9b0ab088.gifv)
 
 $\text{\color{#A82020}{♘}}$ <a href="https://github.com/mrfishsandwhich">@𝐦𝐫𝐟𝐢𝐬𝐡𝐬𝐚𝐧𝐝𝐰𝐡𝐢𝐜𝐡</a> $\text{\color{#B52B24}{𝐢𝐬} \color{#C43E29}{𝐊𝐧𝐨𝐱} \color{#D05B32}{𝐄𝐯𝐞𝐧𝐭'}\color{#B8793D}{𝐬} \color{#A36F3C}{𝐋𝐨𝐮𝐢𝐬!} \color{#754D32}{[𝐋𝐞𝐟𝐭} \color{#51372C}{𝟒 𝐃𝐞𝐚𝐝]}}$
 
@@ -316,6 +330,8 @@ $\text{\color{#ff3333}{✮}}$ <a href="https://github.com/andreslopper" style="c
 
 $\text{\color{#6495ED}{✮}}$ <a href="https://github.com/AstroXDazzle" style="color: #6495ED;">@𝐀𝐬𝐭𝐫𝐨𝐗𝐃𝐚𝐳𝐳𝐥𝐞</a> $\text{\color{#6495ED}{𝐢𝐬 𝐊𝐧𝐨𝐱'𝐬} \color{#75CDE0}{𝐄𝐯𝐞𝐧𝐭} \color{#4169A1}{𝐀𝐬𝐭𝐫𝐨!} \color{#29265C}{[𝐃𝐚𝐧𝐝𝐲'𝐬 𝐖𝐨𝐫𝐥𝐝]}}$
 
+![](https://64.media.tumblr.com/acb970767a3665507d009c105af7ced5/f3c2e16d35740d46-2f/s640x960/7b1669de251e77135ed966d4c9a3b4ab24e0b73c.gifv)
+
 </p>
 
 <!---
@@ -331,6 +347,8 @@ $\text{\color{#6495ED}{✮}}$ <a href="https://github.com/AstroXDazzle" style="c
 <br>
 
 ![Half Infecteds](https://file.garden/ZroW4OcqSGtS0a5j/tumblr_6c20e7b910dfdfe554bdc6f3ac970809_25248805_75.gif)
+
+![](https://64.media.tumblr.com/eeafbf75563560de4de80400b2a68ac8/c4e29044afee4045-ff/s100x200/f9603c36372d931bf0c405f8dfd104abb67348ae.gifv)
 
 </p>
 
@@ -432,6 +450,7 @@ $\text{\color{#0e632d}{☣}}$ <a href="https://github.com/ReplicaOfAffection" st
 
 $\text{\color{#278b45}{☣}}$ <a href="https://github.com/6-bloodhound-6" style="color: #278b45;">@𝟔-𝐛𝐥𝐨𝐨𝐝𝐡𝐨𝐮𝐧𝐝-𝟔</a> $\text{\color{#278b45}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#42b85a}{𝐓𝐡𝐨𝐦𝐚𝐬} \color{#72d66b}{(ˆ⎯ˆ/𝐇𝐖𝐖𝐇𝐏)} \color{#42b85a}{𝐀𝐧𝐝} \color{#278b45}{𝐅𝐫𝐞𝐬𝐡 "𝐒𝐚𝐧𝐬"!} \color{#278b45}{[𝐔𝐓𝐌𝐕]}}$
 
+![](https://64.media.tumblr.com/e9e4015d97ee14e4a6ec4c589cd83844/f3c2e16d35740d46-4e/s400x600/f1c98bded983c560e6593b20c18bfb30fd42eee6.gifv)
 
 </p>
 
@@ -448,6 +467,8 @@ $\text{\color{#278b45}{☣}}$ <a href="https://github.com/6-bloodhound-6" style=
 <img width="100" height="100" src="https://pzwiki.net/w/images/3/3e/Moodle_Icon_Zombie.png?20230518201408" /> <img height="50" width="300" src="https://file.garden/ZroW4OcqSGtS0a5j/Untitled297.png" /> <br>
 
 ![Infecteds](https://file.garden/ZroW4OcqSGtS0a5j/tumblr_e766542b34586c4cfae4e5d4538fb903_e50c9e3c_75.gif) <br>
+
+![](https://64.media.tumblr.com/c51dda6911ce43c3472e70236ba3d14d/b1b6c11a75f99e62-7a/s100x200/2eed9e3a010823fa6e3428f9fdbe97d895e3aa4a.pnj)
 
 $\text{\color{#DDBB34}{𖥻 ׁ ׅ 𝐒𝐎𝐋𝐀𝐑𝐈𝐒 ᝰ.} \color{#E5BE38}{𝐓𝐞𝐨 𝐢𝐬 𝐊𝐧𝐨𝐱} \color{#C3C5A9}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#A5BEC0}{𝐌𝐞𝐩𝐡𝐢𝐥𝐞𝐬} \color{#8299A8}{𝐓𝐡𝐞 𝐃𝐚𝐫𝐤!}}$ <br>
 $\text{\color{#778B9B}{[𝐒𝐨𝐧𝐢𝐜 𝐓𝐡𝐞 𝐇𝐞𝐝𝐠𝐞𝐡𝐨𝐠} \color{#414F5C}{𝟐𝟎𝟎𝟔]}}$
@@ -564,6 +585,8 @@ $\text{\color{#ff4fa3}{𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧𝐬
 $\text{\color{#ffb347}{†}}$ <a href="https://github.com/9thharbinger" style="color: #e68a24;">@9𝐭𝐡𝐡𝐚𝐫𝐛𝐢𝐧𝐠𝐞𝐫</a> $\text{\color{#e68a24}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#c96b1b}{𝐉𝐚𝐯𝐢𝐞𝐫 𝐄𝐬𝐜𝐮𝐞𝐥𝐥𝐚!} \color{#a94f17}{[𝐑𝐃𝐑𝟏/𝟐]}}$
 
 $\text{\color{#40e0d0}{†}}$ <a href="https://github.com/NocturnalWhisper" style="color: #40e0d0;">@𝐍𝐨𝐜𝐭𝐮𝐫𝐧𝐚𝐥𝐖𝐡𝐢𝐬𝐩𝐞𝐫</a> $\text{\color{#40e0d0}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#20b2aa}{𝐒𝐤𝐢𝐝'𝐬 𝐃𝐚𝐝!} \color{#008b8b}{[𝐒𝐩𝐨𝐨𝐤𝐲 𝐌𝐨𝐧𝐭𝐡]}}$
+
+![](https://64.media.tumblr.com/a722db3138599649dbee72a82ebbcfe1/f3c2e16d35740d46-be/s400x600/0c277b0da3ecc2ba039e9da58b6a4fb0291ac30d.gifv)
 
 </p>
 
