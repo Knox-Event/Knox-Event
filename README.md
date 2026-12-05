@@ -208,6 +208,8 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/nereherrman">@𝐧𝐞𝐫𝐞𝐡𝐞𝐫𝐫𝐦𝐚𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐞𝐠𝐨𝐫! [𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]
 
+$\\text{\\color{#862525}{✮}}$ <a href="https://github.com/MapleSyrup-dot" style="color: #b06a19;">@𝐌𝐚𝐩𝐥𝐞𝐒𝐲𝐫𝐮𝐩-𝐝𝐨𝐭</a> $\\text{\\color{#b06a19}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#862525}{𝐋𝐞𝐩𝐢𝐝𝐡𝐨𝐧𝐤!}}$ $\\text{\\color{#b06a19}{\[𝐃𝐨𝐨𝐝𝐥𝐞 𝐖𝐨𝐫𝐥𝐝\]}}$
+
 $\\text{\\color{#65428A}{✮}}$ <a href="https://github.com/literallyharkness" style="color: #8057A8;">@𝐥𝐢𝐭𝐞𝐫𝐚𝐥𝐥𝐲𝐡𝐚𝐫𝐤𝐧𝐞𝐬𝐬</a> $\\text{\\color{#8057A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#A17BC4}{𝐀𝐠𝐚𝐭𝐡𝐚 𝐇𝐚𝐫𝐤𝐧𝐞𝐬𝐬!}}$ $\\text{\\color{#C4A9DF}{[𝐌𝐚𝐫𝐯𝐞𝐥]}}$
 
 
@@ -234,6 +236,15 @@ $\text{\color{#7CFC00}{✮}}$ <a href="https://github.com/str4wb3rrym00nzz">@�
 
 $\text{\color{#F29E30}{♡}}$ <a href="https://github.com/croistime" style="color: #F29E30;">@𝐜𝐫𝐨𝐢𝐬𝐭𝐢𝐦𝐞</a> $\text{\color{#F29E30}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐂𝐫𝐨𝐢𝐬𝐬𝐚𝐧𝐭 𝐂𝐨𝐨𝐤𝐢𝐞! [𝐂𝐨𝐨𝐤𝐢𝐞 𝐑𝐮𝐧]}}$<br>
 $\text{\color{#F29E30}{𝐀𝐧𝐝 ♪ 𝐏𝐞𝐫𝐟𝐞𝐜𝐭 𝐁𝐫𝐚𝐧𝐝𝐞𝐝 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞𝐬! ♪ 𝐛𝐲 𝐍𝐞𝐫𝐨'𝐬 𝐃𝐚𝐲 𝐚𝐭 𝐃𝐢𝐬𝐧𝐞𝐲𝐥𝐚𝐧𝐝}}$
+
+$\text{\color{#428CCB}{✮}}$ <a href="https://github.com/chIoroform" style="color: #428CCB;">@𝐜𝐡𝐈𝐨𝐫𝐨𝐟𝐨𝐫𝐦</a> $\text{\color{#428CCB}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#428CCB}{𝐃𝐨𝐜𝐭𝐨𝐫 𝐒𝐭𝐫𝐚𝐧𝐠𝐞!}}$ $\text{\color{#428CCB}{[𝐌𝐚𝐫𝐯𝐞𝐥]}}$
+
+$\text{\color{#DEF05D}{⑅ ◟𐔌ຼᩙ𓈒˙ 🍏}}$ <a href="https://github.com/MissingTextuer" style="color: #A2C145;">@𝐌𝐢𝐬𝐬𝐢𝐧𝐠𝐓𝐞𝐱𝐭𝐮𝐞𝐫</a> $\text{\color{#DEF05D}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#A2C145}{𝐅𝐚𝐧𝐠𝐬𝐰𝐨𝐫𝐭𝐡!}}$ $\text{\color{#DEF05D}{[𝐑𝐞𝐠𝐫𝐞𝐭𝐞𝐯𝐚𝐭𝐨𝐫]}}$ <br>
+$\text{\color{#A2C145}{𝐀𝐧𝐝 ♪ 𝐆𝐨𝐭 𝐓𝐡𝐞 𝐇𝐨𝐭𝐬 ♪}}
+$\text{\color{#DEF05D}{𝐁𝐲 𝐌𝐢𝐜𝐡𝐚𝐞𝐥 𝐉𝐚𝐜𝐤𝐬𝐨𝐧!}}$
+
+✮ <a href="https://github.com/flaskofvodka" style="color: #59A9A0;">@𝐟𝐥𝐚𝐬𝐤𝐨𝐟𝐯𝐨𝐝𝐤𝐚</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐓𝐨𝐦! [𝐄𝐝𝐝𝐬𝐰𝐨𝐫𝐥𝐝] <br>
+𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐀 𝐇𝐚𝐫𝐩𝐨𝐨𝐧
 
 ✮ <a href="https://github.com/screworangeslugs">@𝐬𝐜𝐫𝐞𝐰𝐨𝐫𝐚𝐧𝐠𝐞𝐬𝐥𝐮𝐠𝐬</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐍𝐞𝐰𝐛𝐢𝐞! <br> 
 [𝐇𝐨𝐨𝐩𝐬 𝐚𝐧𝐝 𝐘𝐨𝐲𝐨]
@@ -299,6 +310,8 @@ $\text{\color{#B81708}{[𝟐} \color{#A80F08}{𝐁𝐫𝐨𝐤𝐞} \color{#8808
 ✮ <a href="https://github.com/elliot-builder-fictkin">@𝐞𝐥𝐥𝐢𝐨𝐭-𝐛𝐮𝐢𝐥𝐝𝐞𝐫-𝐟𝐢𝐜𝐭𝐤𝐢𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐄𝐥𝐥𝐢𝐨𝐭 𝐁𝐮𝐢𝐥𝐝𝐞𝐫! <br>
 [𝐖𝐀𝐀𝐏𝐏, 𝐅𝐨𝐫𝐬𝐚𝐤𝐞𝐧 + 𝐨𝐭𝐡𝐞𝐫𝐬] <br>
 𝐀𝐧𝐝 𝐌𝐜𝐃𝐨𝐧𝐚𝐥𝐝𝐬 𝐈𝐧 𝐓𝐡𝐞 𝐏𝐞𝐧𝐭𝐚𝐠𝐨𝐧 ♪ !
+
+$\text{\color{#D9B84F}{✮}}$ <a href="https://github.com/sa9arata" style="color: #E8DCA8;">@𝐬𝐚𝟗𝐚𝐫𝐚𝐭𝐚</a> $\text{\color{#F0E8C9}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#F7F2E3}{𝐒𝐚𝐩𝐚𝐫𝐚𝐭𝐚!}}$ $\text{\color{#FFFFFF}{[𝐘𝐨𝐮𝐓𝐮𝐛𝐞𝐫]}}$
 
 $\text{\color{#174D35}{✮}}$ <a href="https://github.com/god-of-stories" style="color: #286B46;">@𝐠𝐨𝐝-𝐨𝐟-𝐬𝐭𝐨𝐫𝐢𝐞𝐬</a> $\text{\color{#347F50}{𝐢𝐬 𝐊𝐧𝐨𝐱}}$ $\text{\color{#45965A}{𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#659B45}{𝐋𝐨𝐤𝐢}}$ $\text{\color{#A18D36}{𝐋𝐚𝐮𝐟𝐞𝐲𝐬𝐨𝐧!}}$ $\text{\color{#78652B}{[𝐌𝐚𝐫𝐯𝐞𝐥]}}$
 
@@ -367,7 +380,7 @@ $\text{\color{#00d2be}{꒰ 🍝🏁 ꒱}}$ <a href="https://github.com/AntoneIIi
 
 $\text{\color{#8050A8}{☣}}$ <a href="https://github.com/crazybloxer" style="color: #8050A8;">@𝐜𝐫𝐚𝐳𝐲𝐛𝐥𝐨𝐱𝐞𝐫</a> $\text{\color{#8050A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐂𝐫𝐚𝐳𝐲𝐛𝐥𝐨𝐱! [𝐅𝐥𝐨𝐨𝐝 𝐄𝐬𝐜𝐚𝐩𝐞 𝟐]}}$
 
-$\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/sextaping">@𝐬𝐞𝐱𝐭𝐚𝐩𝐢𝐧𝐠</a> $\text{\color{#ffb7ce}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#ffb7ce}{𝐉𝐨𝐞𝐲 𝐉𝐨𝐫𝐝𝐢𝐬𝐨𝐧! [𝐒𝐥𝐢𝐩𝐤𝐧𝐨𝐭]}}$
+$\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚𝐢𝐧𝐭𝐚𝐧𝐠𝐞𝐥</a> $\text{\color{#ffb7ce}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#ffb7ce}{𝐉𝐨𝐞𝐲 𝐉𝐨𝐫𝐝𝐢𝐬𝐨𝐧! [𝐒𝐥𝐢𝐩𝐤𝐧𝐨𝐭]}}$
 
 ☣ <a href="https://github.com/livingforest">@𝐥𝐢𝐯𝐢𝐧𝐠𝐟𝐨𝐫𝐞𝐬𝐭</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐑𝐚𝐥𝐬𝐞𝐢! [𝐃𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞] + 𝐇𝐢𝐥𝐝𝐚! <br>
 [𝐇𝐢𝐥𝐝𝐚 𝐒𝐡𝐨𝐰] <br>
@@ -404,6 +417,13 @@ $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/sextaping">@𝐬𝐞�
 ☣ <a href="https://github.com/PlanticNurii">@𝐏𝐥𝐚𝐧𝐭𝐢𝐜𝐍𝐮𝐫𝐢𝐢</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐀𝐧𝐝𝐫𝐞𝐰! [𝐁𝐚𝐝 𝐓𝐡𝐢𝐧𝐠𝐬]
 
 ꒰ 🍀 ꒱ <a href="https://github.com/futuristic-maniac">@𝐟𝐮𝐭𝐮𝐫𝐢𝐬𝐭𝐢𝐜-𝐦𝐚𝐧𝐢𝐚𝐜</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐍𝐚𝐠𝐢𝐭𝐨 𝐊𝐨𝐦𝐚𝐞𝐝𝐚! [𝐃𝐚𝐧𝐠𝐚𝐧𝐫𝐨𝐧𝐩𝐚]
+
+$\text{\color{#8B0000}{☣}}$ <a href="https://github.com/yurinpd" style="color: #8B0000;">@𝐲𝐮𝐫𝐢𝐧𝐩𝐝</a> $\text{\color{#8B0000}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#8B0000}{𝐒𝐚𝐧𝐜𝐡𝐨!}}$ $\text{\color{#8B0000}{[𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]}}$
+
+$\text{\color{#54DDEB}{†}}$ <a href="https://github.com/dr-vanta" style="color: #2385C9;">@𝐝𝐫-𝐯𝐚𝐧𝐭𝐚</a> $\text{\color{#1764A5}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#2385C9}{𝐃𝐫. 𝐕𝐚𝐧𝐭𝐚!}}$ $\text{\color{#102D59}{[𝐋𝐨𝐨𝐦𝐢𝐚𝐧 𝐋𝐞𝐠𝐚𝐜𝐲]}}$ <br>
+$\text{\color{#54DDEB}{𝐀𝐧𝐝 𝐏𝐨𝐥𝐮𝐭 𝐂𝐨𝐫𝐩 𝐋𝐚𝐛 ♪}}$ <br>
+$\text{\color{#1764A5}{𝐁𝐲 𝐒𝐲𝐧𝐭𝐡𝐂𝐢𝐭𝐲!}}$
+$\text{\color{#2385C9}{𝐅𝐚𝐯𝐨𝐫𝐢𝐭𝐞 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐀𝐝𝐯𝐚𝐧𝐜𝐞𝐝 𝐁𝐢𝐨𝐦𝐞𝐭𝐫𝐢𝐜 𝐏𝐢𝐬𝐭𝐨𝐥}}$
 
 $\text{\color{#5489D6}{☣}}$ <a href="https://github.com/saezushi" style="color: #9874C9;">@𝐬𝐚𝐞𝐳𝐮𝐬𝐡𝐢</a> $\text{\color{#5489D6}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#9874C9}{𝐖𝐚𝐧𝐝𝐞𝐫𝐞𝐫! [𝐆𝐞𝐧𝐬𝐡𝐢𝐧 𝐈𝐦𝐩𝐚𝐜𝐭]}}$
 
@@ -531,6 +551,10 @@ U ´꓃ ` U <a href="https://github.com/hoobae">@𝐡𝐨𝐨𝐛𝐚𝐞</a> �
 ꒰ 🪓 ꒱ <a href="https://github.com/sharpfrostcherv">@𝐬𝐡𝐚𝐫𝐩𝐟𝐫𝐨𝐬𝐭𝐜𝐡𝐞𝐫𝐯</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐯𝐚𝐧! [𝐁𝐚𝐝 𝐓𝐡𝐢𝐧𝐠𝐬]
 
 † <a href="https://github.com/cherrip1e">@𝐜𝐡𝐞𝐫𝐫𝐢𝐩𝟏𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐧𝐟𝐞𝐫𝐧𝐮𝐬! [𝐃𝐞𝐚𝐝𝐥𝐨𝐜𝐤]
+
+$\text{\color{#5CD695}{‧˚꒰ 🌈📺 ꒱༘‧—}}$ <a href="https://github.com/MxPuzzles" style="color: #51BE7E;">@𝐌𝐱𝐏𝐮𝐳𝐳𝐥𝐞𝐬</a> $\text{\color{#5CD695}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#51BE7E}{𝐌𝐫. 𝐏𝐮𝐳𝐳𝐥𝐞𝐬!}}$ $\text{\color{#5CD695}{[𝐂𝐚𝐥𝐥𝐢𝐧𝐠 𝐀𝐥𝐥 𝐕𝐢𝐥𝐥𝐚𝐢𝐧𝐬 / 𝐒𝐌𝐆𝟒]}}$
+$\text{\color{#51BE7E}{𝐀𝐧𝐝 ♪ 𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 ♪}}
+$\text{\color{#5CD695}{𝐁𝐲 𝐒𝐌𝐆𝟒!}}$
 
 $\text{\color{#A64B55}{†}}$ <a href="https://github.com/fukounagirl" style="color: #D98B9B;">@𝐟𝐮𝐤𝐨𝐮𝐧𝐚𝐠𝐢𝐫𝐥</a> $\text{\color{#A64B55}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#C46B7D}{𝐊𝐚𝐯𝐞𝐡!}}$ $\text{\color{#E6A8B5}{[𝐆𝐞𝐧𝐬𝐡𝐢𝐧 𝐈𝐦𝐩𝐚𝐜𝐭]}}$
 
