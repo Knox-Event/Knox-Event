@@ -212,7 +212,6 @@ $\\text{\\color{#862525}{✮}}$ <a href="https://github.com/MapleSyrup-dot" styl
 
 $\\text{\\color{#65428A}{✮}}$ <a href="https://github.com/literallyharkness" style="color: #8057A8;">@𝐥𝐢𝐭𝐞𝐫𝐚𝐥𝐥𝐲𝐡𝐚𝐫𝐤𝐧𝐞𝐬𝐬</a> $\\text{\\color{#8057A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#A17BC4}{𝐀𝐠𝐚𝐭𝐡𝐚 𝐇𝐚𝐫𝐤𝐧𝐞𝐬𝐬!}}$ $\\text{\\color{#C4A9DF}{[𝐌𝐚𝐫𝐯𝐞𝐥]}}$
 
-
 $\\text{\\color{#397B9E}{꒰ 🧋 ꒱}}$ <a href="https://github.com/ayatosbathwater" style="color: #59A9A0;">@𝐚𝐲𝐚𝐭𝐨𝐬𝐛𝐚𝐭𝐡𝐰𝐚𝐭𝐞𝐫</a> $\\text{\\color{#59A9A0}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#83C68A}{𝐊𝐚𝐦𝐢𝐬𝐚𝐭𝐨 𝐀𝐲𝐚𝐭𝐨!}}$ $\\text{\\color{#A5D69B}{[𝐆𝐞𝐧𝐬𝐡𝐢𝐧 𝐈𝐦𝐩𝐚𝐜𝐭]}}$
 
 $\text{\color{#0818A8}{✮}}$ <a href="https://github.com/lacette">@𝐥𝐚𝐜𝐞𝐭𝐭𝐞</a> $\text{\color{#0818A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐢𝐬𝐭𝐞𝐫 𝐅𝐚𝐧𝐭𝐚𝐬𝐭𝐢𝐜! [𝐌𝐚𝐫𝐯𝐞𝐥]}}$
@@ -240,7 +239,7 @@ $\text{\color{#F29E30}{𝐀𝐧𝐝 ♪ 𝐏𝐞𝐫𝐟𝐞𝐜𝐭 𝐁𝐫�
 $\text{\color{#428CCB}{✮}}$ <a href="https://github.com/chIoroform" style="color: #428CCB;">@𝐜𝐡𝐈𝐨𝐫𝐨𝐟𝐨𝐫𝐦</a> $\text{\color{#428CCB}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#428CCB}{𝐃𝐨𝐜𝐭𝐨𝐫 𝐒𝐭𝐫𝐚𝐧𝐠𝐞!}}$ $\text{\color{#428CCB}{[𝐌𝐚𝐫𝐯𝐞𝐥]}}$
 
 $\text{\color{#DEF05D}{⑅ ◟𐔌ຼᩙ𓈒˙ 🍏}}$ <a href="https://github.com/MissingTextuer" style="color: #A2C145;">@𝐌𝐢𝐬𝐬𝐢𝐧𝐠𝐓𝐞𝐱𝐭𝐮𝐞𝐫</a> $\text{\color{#DEF05D}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#A2C145}{𝐅𝐚𝐧𝐠𝐬𝐰𝐨𝐫𝐭𝐡!}}$ $\text{\color{#DEF05D}{[𝐑𝐞𝐠𝐫𝐞𝐭𝐞𝐯𝐚𝐭𝐨𝐫]}}$ <br>
-$\text{\color{#A2C145}{𝐀𝐧𝐝 ♪ 𝐆𝐨𝐭 𝐓𝐡𝐞 𝐇𝐨𝐭𝐬 ♪}}
+$\text{\color{#A2C145}{𝐀𝐧𝐝 ♪ 𝐆𝐨𝐭 𝐓𝐡𝐞 𝐇𝐨𝐭𝐬 ♪}}$
 $\text{\color{#DEF05D}{𝐁𝐲 𝐌𝐢𝐜𝐡𝐚𝐞𝐥 𝐉𝐚𝐜𝐤𝐬𝐨𝐧!}}$
 
 ✮ <a href="https://github.com/flaskofvodka" style="color: #59A9A0;">@𝐟𝐥𝐚𝐬𝐤𝐨𝐟𝐯𝐨𝐝𝐤𝐚</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐓𝐨𝐦! [𝐄𝐝𝐝𝐬𝐰𝐨𝐫𝐥𝐝] <br>
