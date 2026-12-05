@@ -552,7 +552,7 @@ U ´꓃ ` U <a href="https://github.com/hoobae">@𝐡𝐨𝐨𝐛𝐚𝐞</a> �
 † <a href="https://github.com/cherrip1e">@𝐜𝐡𝐞𝐫𝐫𝐢𝐩𝟏𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐧𝐟𝐞𝐫𝐧𝐮𝐬! [𝐃𝐞𝐚𝐝𝐥𝐨𝐜𝐤]
 
 $\text{\color{#5CD695}{‧˚꒰ 🌈📺 ꒱༘‧—}}$ <a href="https://github.com/MxPuzzles" style="color: #51BE7E;">@𝐌𝐱𝐏𝐮𝐳𝐳𝐥𝐞𝐬</a> $\text{\color{#5CD695}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#51BE7E}{𝐌𝐫. 𝐏𝐮𝐳𝐳𝐥𝐞𝐬!}}$ $\text{\color{#5CD695}{[𝐂𝐚𝐥𝐥𝐢𝐧𝐠 𝐀𝐥𝐥 𝐕𝐢𝐥𝐥𝐚𝐢𝐧𝐬 / 𝐒𝐌𝐆𝟒]}}$
-$\text{\color{#51BE7E}{𝐀𝐧𝐝 ♪ 𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 ♪}}
+$\text{\color{#51BE7E}{𝐀𝐧𝐝 ♪ 𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 ♪}}$
 $\text{\color{#5CD695}{𝐁𝐲 𝐒𝐌𝐆𝟒!}}$
 
 $\text{\color{#A64B55}{†}}$ <a href="https://github.com/fukounagirl" style="color: #D98B9B;">@𝐟𝐮𝐤𝐨𝐮𝐧𝐚𝐠𝐢𝐫𝐥</a> $\text{\color{#A64B55}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#C46B7D}{𝐊𝐚𝐯𝐞𝐡!}}$ $\text{\color{#E6A8B5}{[𝐆𝐞𝐧𝐬𝐡𝐢𝐧 𝐈𝐦𝐩𝐚𝐜𝐭]}}$
