@@ -16,7 +16,7 @@ December 2nd. <br>
 
 ![](https://gloomy-poison.neocities.org/scene_graphics/pinkandblackskullfavicon.gif) hehe its december!! merry christmas to anyone who celebrates it this month + have a wonderful day/evening to those who doesnt! (⁠ ⁠╹⁠▽⁠╹⁠ ⁠)
 
-- we'll try to update during the weekends teehee in the meantime We'll go.. play project zomboid... 😳 for winter season..
+- we'll try to update anytime we can, in the meantime We'll go.. play project zomboid... 😳 for christmas updates
 
 — spiffo <br>
 
