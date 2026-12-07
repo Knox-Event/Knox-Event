@@ -208,10 +208,9 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/nereherrman">@𝐧𝐞𝐫𝐞𝐡𝐞𝐫𝐫𝐦𝐚𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐞𝐠𝐨𝐫! [𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]
 
-$\text{\color{#E58A3A}{✮}}$ <a href="https://github.com/martyfaa" style="color: #D49A45;">@𝐦𝐚𝐫𝐭𝐲𝐟𝐚𝐚</a> $\text{\color{#269C91}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#167D83}{𝐂𝐨𝐢𝐥!}}$ $\text{\color{#269C91}{[𝐏𝐡𝐢𝐠𝐡𝐭𝐢𝐧𝐠]}}$
+$\text{\color{#F28C28}{✮}}$ <a href="https://github.com/martyfaa" style="color: #E97842;">@𝐦𝐚𝐫𝐭𝐲𝐟𝐚𝐚</a> $\text{\color{#D85F65}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#20A99A}{𝐂𝐨𝐢𝐥!}}$ $\text{\color{#087E8B}{[𝐏𝐡𝐢𝐠𝐡𝐭𝐢𝐧𝐠]}}$
 
-$\text{\color{#8B6B6B}{ᓚᘏᕐᐷ}}$ <a href="https://github.com/peepzoz" style="color: #A98F5C;">@𝐩𝐞𝐞𝐩𝐳𝐨𝐳</a> $\text{\color{#775575}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#642E86}{𝐁𝐚𝐬𝐢𝐥 𝐨𝐟 𝐁𝐚𝐤𝐞𝐫 𝐒𝐭𝐫𝐞𝐞𝐭!}}$ $\text{\color{#C7B360}{[𝐓𝐡𝐞 𝐆𝐫𝐞𝐚𝐭 𝐌𝐨𝐮𝐬𝐞 𝐃𝐞𝐭𝐞𝐜𝐭𝐢𝐯𝐞]}}$ <br>
-$\text{\color{#8B6B6B}{𝐀𝐧𝐝 ♪}}$ $\text{\color{#775575}{𝐋𝐢𝐛𝐞𝐫𝐭𝐚𝐧𝐠𝐨 ♪}}$ $\text{\color{#642E86}{𝐛𝐲}}$ $\text{\color{#C7B360}{𝐀𝐬𝐭𝐨𝐫 𝐏𝐢𝐚𝐳𝐳𝐨𝐥𝐥𝐚!}}$
+ᓚᘏᕐᐷ <a href="https://github.com/peepzoz">@𝐩𝐞𝐞𝐩𝐳𝐨𝐳</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐁𝐚𝐬𝐢𝐥 𝐨𝐟 𝐁𝐚𝐤𝐞𝐫 𝐒𝐭𝐫𝐞𝐞𝐭! [𝐓𝐡𝐞 𝐆𝐫𝐞𝐚𝐭 𝐌𝐨𝐮𝐬𝐞 𝐃𝐞𝐭𝐞𝐜𝐭𝐢𝐯𝐞] 𝐀𝐧𝐝 ♪ 𝐋𝐢𝐛𝐞𝐫𝐭𝐚𝐧𝐠𝐨 ♪ 𝐛𝐲 𝐀𝐬𝐭𝐨𝐫 𝐏𝐢𝐚𝐳𝐳𝐨𝐥𝐥𝐚!
 
 $\\text{\\color{#862525}{✮}}$ <a href="https://github.com/MapleSyrup-dot" style="color: #b06a19;">@𝐌𝐚𝐩𝐥𝐞𝐒𝐲𝐫𝐮𝐩-𝐝𝐨𝐭</a> $\\text{\\color{#b06a19}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\\text{\\color{#862525}{𝐋𝐞𝐩𝐢𝐝𝐡𝐨𝐧𝐤!}}$ $\\text{\\color{#b06a19}{\[𝐃𝐨𝐨𝐝𝐥𝐞 𝐖𝐨𝐫𝐥𝐝\]}}$
 
