@@ -208,7 +208,7 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/nereherrman">@𝐧𝐞𝐫𝐞𝐡𝐞𝐫𝐫𝐦𝐚𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐞𝐠𝐨𝐫! [𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]
 
-$\text{\color{#F28C28}{✮}}$ <a href="https://github.com/martyfaa" style="color: #E68A3D;">@𝐦𝐚𝐫𝐭𝐲𝐟𝐚𝐚</a> $\text{\color{#D98B59}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#78A98B}{𝐂𝐨𝐢𝐥!}}$ $\text{\color{#168F91}{[𝐏𝐡𝐢𝐠𝐡𝐭𝐢𝐧𝐠]}}$
+$\text{\color{#FF8A24}{✮}}$ <a href="https://github.com/martyfaa" style="color: #F59B36;">@𝐦𝐚𝐫𝐭𝐲𝐟𝐚𝐚</a> $\text{\color{#EEA044}{𝐢𝐬}}$ $\text{\color{#DDB45A}{𝐊𝐧𝐨𝐱}}$ $\text{\color{#C5B96A}{𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#A6B779}{𝐂𝐨}}$$\text{\color{#79B68B}{𝐢𝐥!}}$ $\text{\color{#42AA96}{[𝐏𝐡𝐢𝐠𝐡𝐭𝐢𝐧𝐠]}}$
 
 ᓚᘏᕐᐷ <a href="https://github.com/peepzoz">@𝐩𝐞𝐞𝐩𝐳𝐨𝐳</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐁𝐚𝐬𝐢𝐥 𝐨𝐟 𝐁𝐚𝐤𝐞𝐫 𝐒𝐭𝐫𝐞𝐞𝐭! [𝐓𝐡𝐞 𝐆𝐫𝐞𝐚𝐭 𝐌𝐨𝐮𝐬𝐞 𝐃𝐞𝐭𝐞𝐜𝐭𝐢𝐯𝐞] 𝐀𝐧𝐝 ♪ 𝐋𝐢𝐛𝐞𝐫𝐭𝐚𝐧𝐠𝐨 ♪ 𝐛𝐲 𝐀𝐬𝐭𝐨𝐫 𝐏𝐢𝐚𝐳𝐳𝐨𝐥𝐥𝐚!
 
