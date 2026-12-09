@@ -206,6 +206,9 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/Supreme-Angel">@𝐒𝐮𝐩𝐫𝐞𝐦𝐞-𝐀𝐧𝐠𝐞𝐥</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐚𝐛𝐫𝐢𝐞𝐥! [𝐔𝐋𝐓𝐑𝐀𝐊𝐈𝐋𝐋]
 
+✮ <a href="https://github.com/B1TTER-PUPP3T">@𝐁𝟏𝐓𝐓𝐄𝐑-𝐏𝐔𝐏𝐏𝟑𝐓</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐧𝐣𝐢𝐫𝐨 𝐒𝐚𝐧𝐨! [𝐓𝐨𝐤𝐲𝐨 𝐑𝐞𝐯𝐞𝐧𝐠𝐞𝐫𝐬]
+𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧𝐬: 𝐊𝐢𝐜𝐤𝐬 / 𝐌𝐢𝐱𝐞𝐝 𝐌𝐚𝐫𝐭𝐢𝐚𝐥 𝐀𝐫𝐭𝐬!
+
 ✮ <a href="https://github.com/nereherrman">@𝐧𝐞𝐫𝐞𝐡𝐞𝐫𝐫𝐦𝐚𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐞𝐠𝐨𝐫! [𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]
 
 $\text{\color{#FF8A24}{✮}}$ <a href="https://github.com/martyfaa" style="color: #F59B36;">@𝐦𝐚𝐫𝐭𝐲𝐟𝐚𝐚</a> $\text{\color{#EEA044}{𝐢𝐬}}$ $\text{\color{#DDB45A}{𝐊𝐧𝐨𝐱}}$ $\text{\color{#C5B96A}{𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#79B68B}{𝐂𝐨𝐢𝐥!}}$ $\text{\color{#42AA96}{[𝐏𝐡𝐢𝐠𝐡𝐭𝐢𝐧𝐠]}}$
@@ -245,6 +248,9 @@ $\text{\color{#428CCB}{✮}}$ <a href="https://github.com/chIoroform" style="col
 $\text{\color{#DEF05D}{⑅ ◟𐔌ຼᩙ𓈒˙ 🍏}}$ <a href="https://github.com/MissingTextuer" style="color: #A2C145;">@𝐌𝐢𝐬𝐬𝐢𝐧𝐠𝐓𝐞𝐱𝐭𝐮𝐞𝐫</a> $\text{\color{#DEF05D}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#A2C145}{𝐅𝐚𝐧𝐠𝐬𝐰𝐨𝐫𝐭𝐡!}}$ $\text{\color{#DEF05D}{[𝐑𝐞𝐠𝐫𝐞𝐭𝐞𝐯𝐚𝐭𝐨𝐫]}}$ <br>
 $\text{\color{#A2C145}{𝐀𝐧𝐝 ♪ 𝐆𝐨𝐭 𝐓𝐡𝐞 𝐇𝐨𝐭𝐬 ♪}}$
 $\text{\color{#DEF05D}{𝐁𝐲 𝐌𝐢𝐜𝐡𝐚𝐞𝐥 𝐉𝐚𝐜𝐤𝐬𝐨𝐧!}}$
+
+$\text{\color{#123D6C}{ᖭི⛼ᖫྀ}}$ <a href="https://github.com/linkedsvvord">@𝐥𝐢𝐧𝐤𝐞𝐝𝐬𝐯𝐯𝐨𝐫𝐝</a> $\text{\color{#123D6C}{𝐢𝐬} \color{#FFD34E}{𝐊𝐧𝐨𝐱} \color{#CB3333}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#123D6C}{𝐋𝐢𝐧𝐤!} \color{#FFD34E}{[𝐓𝐡𝐞} \color{#CB3333}{𝐋𝐞𝐠𝐞𝐧𝐝} \color{#123D6C}{𝐨𝐟} \color{#FFD34E}{𝐙𝐞𝐥𝐝𝐚]}}$
+$\text{\color{#123D6C}{𝐅𝐚𝐯𝐨𝐮𝐫𝐢𝐭𝐞} \color{#FFD34E}{𝐖𝐞𝐚𝐩𝐨𝐧𝐬:} \color{#CB3333}{𝐌𝐚𝐬𝐭𝐞𝐫} \color{#123D6C}{𝐒𝐰𝐨𝐫𝐝} \color{#FFD34E}{𝐚𝐧𝐝} \color{#CB3333}{𝐇𝐲𝐥𝐢𝐚𝐧} \color{#123D6C}{𝐒𝐡𝐢𝐞𝐥𝐝}}$
 
 ✮ <a href="https://github.com/flaskofvodka" style="color: #59A9A0;">@𝐟𝐥𝐚𝐬𝐤𝐨𝐟𝐯𝐨𝐝𝐤𝐚</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐓𝐨𝐦! [𝐄𝐝𝐝𝐬𝐰𝐨𝐫𝐥𝐝] <br>
 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐀 𝐇𝐚𝐫𝐩𝐨𝐨𝐧
@@ -423,6 +429,9 @@ $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚�
 
 $\text{\color{#8B0000}{☣}}$ <a href="https://github.com/yurinpd" style="color: #8B0000;">@𝐲𝐮𝐫𝐢𝐧𝐩𝐝</a> $\text{\color{#8B0000}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#8B0000}{𝐒𝐚𝐧𝐜𝐡𝐨!}}$ $\text{\color{#8B0000}{[𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]}}$
 
+$\text{\color{#FFB6D9}{꒰ 🧬 ꒱}}$ <a href="https://github.com/kaangeI">@𝐤𝐚𝐚𝐧𝐠𝐞𝐈</a> $\text{\color{#F5B9DE}{𝐢𝐬} \color{#E9BFE6}{𝐊𝐧𝐨𝐱} \color{#D8C8F0}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#C5D2F8}{𝐊𝐚𝐧𝐠𝐞𝐥 / 𝐀𝐦𝐞-𝐜𝐡𝐚𝐧!} \color{#A7D8FF}{[𝐍𝐞𝐞𝐝𝐲 𝐒𝐭𝐫𝐞𝐚𝐦𝐞𝐫 𝐎𝐯𝐞𝐫𝐥𝐨𝐚𝐝]}}$ <br>
+$\text{\color{#FFB6D9}{𝐀𝐧𝐝} \color{#E9BFE6}{♪ 𝐈𝐧𝐭𝐞𝐫𝐧𝐞𝐭 𝐘𝐚𝐦𝐞𝐫𝐨 ♪} \color{#A7D8FF}{𝐁𝐲 𝐀𝐢𝐨𝐛𝐚𝐡𝐧!}}$
+
 $\text{\color{#54DDEB}{†}}$ <a href="https://github.com/dr-vanta" style="color: #2385C9;">@𝐝𝐫-𝐯𝐚𝐧𝐭𝐚</a> $\text{\color{#1764A5}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#2385C9}{𝐃𝐫. 𝐕𝐚𝐧𝐭𝐚!}}$ $\text{\color{#102D59}{[𝐋𝐨𝐨𝐦𝐢𝐚𝐧 𝐋𝐞𝐠𝐚𝐜𝐲]}}$ <br>
 $\text{\color{#54DDEB}{𝐀𝐧𝐝 𝐏𝐨𝐥𝐮𝐭 𝐂𝐨𝐫𝐩 𝐋𝐚𝐛 ♪}}$ <br>
 $\text{\color{#1764A5}{𝐁𝐲 𝐒𝐲𝐧𝐭𝐡𝐂𝐢𝐭𝐲!}}$
@@ -554,6 +563,8 @@ U ´꓃ ` U <a href="https://github.com/hoobae">@𝐡𝐨𝐨𝐛𝐚𝐞</a> �
 ꒰ 🪓 ꒱ <a href="https://github.com/sharpfrostcherv">@𝐬𝐡𝐚𝐫𝐩𝐟𝐫𝐨𝐬𝐭𝐜𝐡𝐞𝐫𝐯</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐯𝐚𝐧! [𝐁𝐚𝐝 𝐓𝐡𝐢𝐧𝐠𝐬]
 
 † <a href="https://github.com/cherrip1e">@𝐜𝐡𝐞𝐫𝐫𝐢𝐩𝟏𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐧𝐟𝐞𝐫𝐧𝐮𝐬! [𝐃𝐞𝐚𝐝𝐥𝐨𝐜𝐤]
+
+$\text{\color{#D94A4A}{꒰ ✦ ꒱}}$ <a href="https://github.com/f1refist">@𝐟𝟏𝐫𝐞𝐟𝐢𝐬𝐭</a> $\text{\color{#D94A4A}{𝐢𝐬} \color{#C75B63}{𝐊𝐧𝐨𝐱} \color{#B66B7C}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#987D9B}{𝐏𝐨𝐫𝐭𝐠𝐚𝐬} \color{#718DBB}{𝐃.} \color{#477EBA}{𝐀𝐜𝐞!} \color{#477EBA}{[𝐎𝐧𝐞} \color{#356DAA}{𝐏𝐢𝐞𝐜𝐞]}}$
 
 $\text{\color{#5CD695}{‧˚꒰ 🌈📺 ꒱༘‧—}}$ <a href="https://github.com/MxPuzzles" style="color: #51BE7E;">@𝐌𝐱𝐏𝐮𝐳𝐳𝐥𝐞𝐬</a> $\text{\color{#5CD695}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#51BE7E}{𝐌𝐫. 𝐏𝐮𝐳𝐳𝐥𝐞𝐬!}}$ $\text{\color{#5CD695}{[𝐂𝐚𝐥𝐥𝐢𝐧𝐠 𝐀𝐥𝐥 𝐕𝐢𝐥𝐥𝐚𝐢𝐧𝐬 / 𝐒𝐌𝐆𝟒]}}$
 $\text{\color{#51BE7E}{𝐀𝐧𝐝 ♪ 𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 ♪}}$
