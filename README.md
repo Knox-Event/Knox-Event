@@ -206,7 +206,7 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/Supreme-Angel">@𝐒𝐮𝐩𝐫𝐞𝐦𝐞-𝐀𝐧𝐠𝐞𝐥</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐚𝐛𝐫𝐢𝐞𝐥! [𝐔𝐋𝐓𝐑𝐀𝐊𝐈𝐋𝐋]
 
-✮ <a href="https://github.com/B1TTER-PUPP3T">@𝐁𝟏𝐓𝐓𝐄𝐑-𝐏𝐔𝐏𝐏𝟑𝐓</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐧𝐣𝐢𝐫𝐨 𝐒𝐚𝐧𝐨! [𝐓𝐨𝐤𝐲𝐨 𝐑𝐞𝐯𝐞𝐧𝐠𝐞𝐫𝐬]
+✮ <a href="https://github.com/B1TTER-PUPP3T">@𝐁𝟏𝐓𝐓𝐄𝐑-𝐏𝐔𝐏𝐏𝟑𝐓</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐧𝐣𝐢𝐫𝐨 𝐒𝐚𝐧𝐨! [𝐓𝐨𝐤𝐲𝐨 𝐑𝐞𝐯𝐞𝐧𝐠𝐞𝐫𝐬] <br>
 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧𝐬: 𝐊𝐢𝐜𝐤𝐬 / 𝐌𝐢𝐱𝐞𝐝 𝐌𝐚𝐫𝐭𝐢𝐚𝐥 𝐀𝐫𝐭𝐬!
 
 ✮ <a href="https://github.com/nereherrman">@𝐧𝐞𝐫𝐞𝐡𝐞𝐫𝐫𝐦𝐚𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐞𝐠𝐨𝐫! [𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]
