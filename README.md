@@ -12,11 +12,15 @@
 
 Knox Event Update Log: <br>
 
-December 2nd. <br>
+December 10th. <br>
 
 ![](https://gloomy-poison.neocities.org/scene_graphics/pinkandblackskullfavicon.gif) hehe its december!! merry christmas to anyone who celebrates it this month + have a wonderful day/evening to those who doesnt! (⁠ ⁠╹⁠▽⁠╹⁠ ⁠)
 
-- we'll try to update anytime we can, in the meantime We'll go.. play project zomboid... 😳 for christmas updates
+
+`GITHUB FAILING TO RENDER CODING???`
+- the gitbub coding error just appeared right again and We're absolutely frustrated with that bullshit rIGHT NEOW which prevents any further nominatees unable to have custom colors/gradient. we dont know how to fix this problem gitbub is lIke ??? with their coding stuff with coloring idk
+ - *for now we will stop having custom name colors/gradients available after this*
+ - *you can still req for custom symbols/kaomojis/titles tho >_<*
 
 — spiffo <br>
 
