@@ -69,9 +69,9 @@ $\text{\color{#8a3e15}{the Raccoon}}$
 
 <img width="120" height="130" src="https://pzwiki.net/w/images/0/0d/Be_precise.png" /> <img height="70" width="300" src="https://file.garden/ZroW4OcqSGtS0a5j/Untitled293.png" />
 
-$\text{\color{#4d7c00}{Zombie-themed, inspired by Project Zomboid.}}$
-$\text{\color{#4d7c00}{         Knox-Event is a fan-run community and}}$
-$\text{\color{#4d7c00}{         nomination account.}}$ ![](https://file.garden/ZroW4OcqSGtS0a5j/50e1276b.gif)
+Zombie-themed, inspired by Project Zomboid.
+         Knox-Event is a fan-run community and
+         nomination account. ![](https://file.garden/ZroW4OcqSGtS0a5j/50e1276b.gif)
 
 <table align="right" width="40%">
   <tr>
@@ -91,9 +91,9 @@ $\text{\color{#4d7c00}{         nomination account.}}$ ![](https://file.garden/Z
 
 <div align="left">
 
-$\text{\color{#4d7c00}{I'm doing these mostly for funsies and showing}}$
-            $\text{\color{#4d7c00}{         appreciations for Project Zomboid and users}}$
-         $\text{\color{#4d7c00}{nominated below}}$ ![](https://file.garden/ZroW4OcqSGtS0a5j/50e1276b.gif) 
+I'm doing these mostly for funsies and showing
+                     appreciations for Project Zomboid and users
+         nominated below ![](https://file.garden/ZroW4OcqSGtS0a5j/50e1276b.gif) 
 
  </p>
 
