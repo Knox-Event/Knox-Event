@@ -206,8 +206,6 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/Supreme-Angel">@𝐒𝐮𝐩𝐫𝐞𝐦𝐞-𝐀𝐧𝐠𝐞𝐥</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐚𝐛𝐫𝐢𝐞𝐥! [𝐔𝐋𝐓𝐑𝐀𝐊𝐈𝐋𝐋]
 
-$\text{\color{#C9A0DC}{☯︎}}$ <a href="https://github.com/PSITTACOLOGY">@𝐏𝐒𝐈𝐓𝐓𝐀𝐂𝐎𝐋𝐎𝐆𝐘</a> $\text{\color{#C9A0DC}{𝐢𝐬} \color{#A77BC7}{𝐊𝐧𝐨𝐱} \color{#8758AD}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#693B91}{𝐖𝐢𝐟𝐢𝐞𝐬!} \color{#542C78}{[𝐃𝐞𝐜𝐚𝐲𝐞𝐝} \color{#3D1D5E}{𝐚𝐧𝐝} \color{#301448}{𝐃𝐞𝐜𝐫𝐞𝐩𝐢𝐭]}}$
-
 ✮ <a href="https://github.com/B1TTER-PUPP3T">@𝐁𝟏𝐓𝐓𝐄𝐑-𝐏𝐔𝐏𝐏𝟑𝐓</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐧𝐣𝐢𝐫𝐨 𝐒𝐚𝐧𝐨! [𝐓𝐨𝐤𝐲𝐨 𝐑𝐞𝐯𝐞𝐧𝐠𝐞𝐫𝐬] <br>
 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧𝐬: 𝐊𝐢𝐜𝐤𝐬 / 𝐌𝐢𝐱𝐞𝐝 𝐌𝐚𝐫𝐭𝐢𝐚𝐥 𝐀𝐫𝐭𝐬!
 
@@ -354,6 +352,8 @@ $\text{\color{#3a6741}{[ .ᐟ ]}}$ <a href="https://github.com/zydr4t3" style="c
 $\text{\color{#ff3333}{✮}}$ <a href="https://github.com/andreslopper" style="color: #ff3333;">@𝐚𝐧𝐝𝐫𝐞𝐬𝐥𝐨𝐩𝐩𝐞𝐫</a> $\text{\color{#ff3333}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#b5e619}{𝐓𝐞𝐫𝐫𝐨𝐫 𝐄-𝟒!} \color{#b5e619}{[𝐓𝐡𝐞 𝐁𝐥𝐮𝐞 𝐇𝐮𝐦𝐚𝐧]}}$
 
 $\text{\color{#6495ED}{✮}}$ <a href="https://github.com/AstroXDazzle" style="color: #6495ED;">@𝐀𝐬𝐭𝐫𝐨𝐗𝐃𝐚𝐳𝐳𝐥𝐞</a> $\text{\color{#6495ED}{𝐢𝐬 𝐊𝐧𝐨𝐱'𝐬} \color{#75CDE0}{𝐄𝐯𝐞𝐧𝐭} \color{#4169A1}{𝐀𝐬𝐭𝐫𝐨!} \color{#29265C}{[𝐃𝐚𝐧𝐝𝐲'𝐬 𝐖𝐨𝐫𝐥𝐝]}}$
+
+$\text{\color{#C9A0DC}{☯︎}}$ <a href="https://github.com/PSITTACOLOGY">@𝐏𝐒𝐈𝐓𝐓𝐀𝐂𝐎𝐋𝐎𝐆𝐘</a> $\text{\color{#C9A0DC}{𝐢𝐬} \color{#A77BC7}{𝐊𝐧𝐨𝐱} \color{#8758AD}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#693B91}{𝐖𝐢𝐟𝐢𝐞𝐬!} \color{#542C78}{[𝐃𝐞𝐜𝐚𝐲𝐞𝐝} \color{#3D1D5E}{𝐚𝐧𝐝} \color{#301448}{𝐃𝐞𝐜𝐫𝐞𝐩𝐢𝐭]}}$
 
 ![](https://64.media.tumblr.com/acb970767a3665507d009c105af7ced5/f3c2e16d35740d46-2f/s640x960/7b1669de251e77135ed966d4c9a3b4ab24e0b73c.gifv)
 
