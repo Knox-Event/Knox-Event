@@ -577,7 +577,9 @@ $\text{\color{#5CD695}{𝐁𝐲 𝐒𝐌𝐆𝟒!}}$
 
 $\text{\color{#A64B55}{†}}$ <a href="https://github.com/fukounagirl" style="color: #D98B9B;">@𝐟𝐮𝐤𝐨𝐮𝐧𝐚𝐠𝐢𝐫𝐥</a> $\text{\color{#A64B55}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#C46B7D}{𝐊𝐚𝐯𝐞𝐡!}}$ $\text{\color{#E6A8B5}{[𝐆𝐞𝐧𝐬𝐡𝐢𝐧 𝐈𝐦𝐩𝐚𝐜𝐭]}}$
 
-$\text{\color{#81C3E3}{⋆.˚໑ ݁༝ ۫ ׅ}}$ <a href="https://github.com/MYBRIGHTESTST4R" style="color: #81C3E3;">@𝐌𝐘𝐁𝐑𝐈𝐆𝐇𝐓𝐄𝐒𝐓𝐒𝐓𝟒𝐑</a> $\text{\color{#81C3E3}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐇𝐚𝐞𝐛𝐞𝐨𝐦 𝐊𝐰𝐨𝐧! [𝐎𝐮𝐫 𝐒𝐮𝐧𝐧𝐲 𝐃𝐚𝐲𝐬]}}$
+$\text{\color{#72CDE2}{⋆.˚໑ ݁༝ ۫ ׅ}}$ <a href="https://github.com/MYBRIGHTESTST4R" style="color: #72CDE2;">@𝐌𝐘𝐁𝐑𝐈𝐆𝐇𝐓𝐄𝐒𝐓𝐒𝐓𝟒𝐑</a> $\text{\color{#72CDE2}{𝐢𝐬} \color{#65B4D0}{𝐊𝐧𝐨𝐱} \color{#579DBB}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#4986A5}{𝐇𝐚𝐞𝐛𝐞𝐨𝐦} \color{#3B6F8F}{𝐊𝐰𝐨𝐧!} \color{#315D79}{[𝐎𝐮𝐫} \color{#274B63}{𝐒𝐮𝐧𝐧𝐲} \color{#1D394D}{𝐃𝐚𝐲𝐬]}}$ <br>
+$\text{\color{#72CDE2}{𝐀𝐧𝐝} \color{#579DBB}{♪ 𝐘'𝐚𝐥𝐥 𝐖𝐚𝐧𝐭 𝐚 𝐒𝐢𝐧𝐠𝐥𝐞 ♪} \color{#315D79}{𝐛𝐲 𝐊𝐨Я𝐧!}}$ <br>
+$\text{\color{#72CDE2}{𝐂𝐮𝐫𝐫𝐞𝐧𝐭} \color{#579DBB}{𝐖𝐞𝐚𝐩𝐨𝐧:} \color{#315D79}{𝐀𝐊-𝟒𝟕 𝐀𝐬𝐬𝐚𝐮𝐥𝐭 𝐑𝐢𝐟𝐥𝐞}}$
 
 $\text{\color{#39804A}{†}}$ <a href="https://github.com/DucksEatBreads" style="color: #39804A;">@𝐃𝐮𝐜𝐤𝐬𝐄𝐚𝐭𝐁𝐫𝐞𝐚𝐝𝐬</a> $\text{\color{#39804A}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐉𝐨𝐡𝐧 𝐂𝐨𝐧𝐬𝐭𝐚𝐧𝐭𝐢𝐧𝐞! [𝐃𝐂]}}$<br>
 $\text{\color{#39804A}{𝐀𝐧𝐝 ♪ 𝐑𝐢𝐨𝐭! ♪ 𝐛𝐲 𝐃𝐞𝐚𝐝 𝐊𝐞𝐧𝐧𝐞𝐝𝐲𝐬}}$
