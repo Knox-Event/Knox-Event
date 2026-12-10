@@ -206,6 +206,8 @@ $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱
 
 ✮ <a href="https://github.com/Supreme-Angel">@𝐒𝐮𝐩𝐫𝐞𝐦𝐞-𝐀𝐧𝐠𝐞𝐥</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐚𝐛𝐫𝐢𝐞𝐥! [𝐔𝐋𝐓𝐑𝐀𝐊𝐈𝐋𝐋]
 
+$\text{\color{#C9A0DC}{☯︎}}$ <a href="https://github.com/PSITTACOLOGY">@𝐏𝐒𝐈𝐓𝐓𝐀𝐂𝐎𝐋𝐎𝐆𝐘</a> $\text{\color{#C9A0DC}{𝐢𝐬} \color{#A77BC7}{𝐊𝐧𝐨𝐱} \color{#8758AD}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#693B91}{𝐖𝐢𝐟𝐢𝐞𝐬!} \color{#542C78}{[𝐃𝐞𝐜𝐚𝐲𝐞𝐝} \color{#3D1D5E}{𝐚𝐧𝐝} \color{#301448}{𝐃𝐞𝐜𝐫𝐞𝐩𝐢𝐭]}}$
+
 ✮ <a href="https://github.com/B1TTER-PUPP3T">@𝐁𝟏𝐓𝐓𝐄𝐑-𝐏𝐔𝐏𝐏𝟑𝐓</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐧𝐣𝐢𝐫𝐨 𝐒𝐚𝐧𝐨! [𝐓𝐨𝐤𝐲𝐨 𝐑𝐞𝐯𝐞𝐧𝐠𝐞𝐫𝐬] <br>
 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧𝐬: 𝐊𝐢𝐜𝐤𝐬 / 𝐌𝐢𝐱𝐞𝐝 𝐌𝐚𝐫𝐭𝐢𝐚𝐥 𝐀𝐫𝐭𝐬!
 
@@ -427,6 +429,8 @@ $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚�
 ☣ <a href="https://github.com/PlanticNurii">@𝐏𝐥𝐚𝐧𝐭𝐢𝐜𝐍𝐮𝐫𝐢𝐢</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐀𝐧𝐝𝐫𝐞𝐰! [𝐁𝐚𝐝 𝐓𝐡𝐢𝐧𝐠𝐬]
 
 ꒰ 🍀 ꒱ <a href="https://github.com/futuristic-maniac">@𝐟𝐮𝐭𝐮𝐫𝐢𝐬𝐭𝐢𝐜-𝐦𝐚𝐧𝐢𝐚𝐜</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐍𝐚𝐠𝐢𝐭𝐨 𝐊𝐨𝐦𝐚𝐞𝐝𝐚! [𝐃𝐚𝐧𝐠𝐚𝐧𝐫𝐨𝐧𝐩𝐚]
+
+$\text{\color{#2878D0}{🐦‍⬛}}$ <a href="https://github.com/ThatOrangeCatt" style="color: #2878D0;">@𝐓𝐡𝐚𝐭𝐎𝐫𝐚𝐧𝐠𝐞𝐂𝐚𝐭𝐭</a> $\text{\color{#2878D0}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐢𝐦 𝐂𝐚𝐬𝐩𝐞𝐫! [𝐀 𝐃𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐃𝐞𝐚𝐭𝐡]}}$
 
 $\text{\color{#8B0000}{☣}}$ <a href="https://github.com/yurinpd" style="color: #8B0000;">@𝐲𝐮𝐫𝐢𝐧𝐩𝐝</a> $\text{\color{#8B0000}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#8B0000}{𝐒𝐚𝐧𝐜𝐡𝐨!}}$ $\text{\color{#8B0000}{[𝐋𝐢𝐦𝐛𝐮𝐬 𝐂𝐨𝐦𝐩𝐚𝐧𝐲]}}$
 
