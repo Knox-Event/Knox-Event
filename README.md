@@ -192,6 +192,17 @@ $\text{\color{#df5b3b}{𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: �
 
 $\text{\color{#555555}{✮}}$ <a href="https://github.com/xoxo1ia">@𝐱𝐨𝐱𝐨𝟏𝐢𝐚</a> $\text{\color{#555555}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#555555}{𝐓𝐡𝐞 𝐊𝐧𝐨𝐜𝐤𝐞𝐫!}}$ $\text{\color{#666666}{[𝐌𝐢𝐧𝐞𝐜𝐫𝐚𝐟𝐭}} \text{\color{#999999}{ 𝐇𝐨𝐫𝐫𝐨𝐫]}}$
 
+✮ <a href="https://github.com/phiIemon">@𝐩𝐡𝐢𝐥𝐞𝐦𝐨𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐭𝐭𝐡𝐢𝐚𝐬 𝐂𝐳𝐞𝐫𝐧𝐢𝐧! [𝐈𝐝𝐞𝐧𝐭𝐢𝐭𝐲 𝐕]
+
+✮ <a href="https://github.com/ChanceInMyBed">@𝐂𝐡𝐚𝐧𝐜𝐞𝐈𝐧𝐌𝐲𝐁𝐞𝐝</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐒𝐜𝐨𝐮𝐭! [𝐓𝐞𝐚𝐦 𝐅𝐨𝐫𝐭𝐫𝐞𝐬𝐬 𝟐] <br>
+𝐀𝐧𝐝 𝐓𝐡𝐞 𝐌𝐮𝐬𝐢𝐜 ♪ 𝐓𝐞𝐞𝐧𝐚𝐠𝐞𝐫𝐬 ♪ 𝐁𝐲 𝐌𝐲 𝐂𝐡𝐞𝐦𝐢𝐜𝐚𝐥 𝐑𝐨𝐦𝐚𝐧𝐜𝐞! <br>
+𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐃𝐚𝐫𝐤𝐡𝐞𝐚𝐫𝐭!
+
+(✿◠ᴗ◠) · <a href="https://github.com/UnluckiestGamble">@𝐔𝐧𝐥𝐮𝐜𝐤𝐢𝐞𝐬𝐭𝐆𝐚𝐦𝐛𝐥𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐖𝐞𝐦𝐦𝐛𝐮! [𝐔𝐧𝐬𝐭𝐚𝐛𝐥𝐞 𝐔𝐧𝐢𝐯𝐞𝐫𝐬𝐞/𝐔𝐔𝐒𝐌𝐏] <br>
+𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐀 𝐌𝐚𝐜𝐞!
+
+꒰ 🦝 ꒱ · <a href="https://github.com/ERIC-T-CARTMAN">@𝐄𝐑𝐈𝐂-𝐓-𝐂𝐀𝐑𝐓𝐌𝐀𝐍<a/> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐄𝐫𝐢𝐜 𝐂𝐚𝐫𝐭𝐦𝐚𝐧! [𝐒𝐨𝐮𝐭𝐡 𝐏𝐚𝐫𝐤]
+
 ✮ <a href="https://github.com/mydearmeIancholy">@𝐦𝐲𝐝𝐞𝐚𝐫𝐦𝐞𝐈𝐚𝐧𝐜𝐡𝐨𝐥𝐲</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐏𝐨𝐰𝐞𝐫 ! [𝐂𝐡𝐚𝐢𝐧𝐬𝐚𝐰 𝐌𝐚𝐧]
 
 ✮ <a href="https://github.com/kittyypop">@𝐤𝐢𝐭𝐭𝐲𝐲𝐩𝐨𝐩</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐄𝐮𝐧𝐨𝐢𝐚! [𝐅𝐫𝐨𝐳𝐞𝐧 𝐒𝐨𝐮𝐥/𝐃𝐫𝐞𝐚𝐦 𝐆𝐚𝐦𝐞]
@@ -397,6 +408,8 @@ $\text{\color{#00d2be}{꒰ 🍝🏁 ꒱}}$ <a href="https://github.com/AntoneIIi
 $\text{\color{#8050A8}{☣}}$ <a href="https://github.com/crazybloxer" style="color: #8050A8;">@𝐜𝐫𝐚𝐳𝐲𝐛𝐥𝐨𝐱𝐞𝐫</a> $\text{\color{#8050A8}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐂𝐫𝐚𝐳𝐲𝐛𝐥𝐨𝐱! [𝐅𝐥𝐨𝐨𝐝 𝐄𝐬𝐜𝐚𝐩𝐞 𝟐]}}$
 
 $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚𝐢𝐧𝐭𝐚𝐧𝐠𝐞𝐥</a> $\text{\color{#ffb7ce}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#ffb7ce}{𝐉𝐨𝐞𝐲 𝐉𝐨𝐫𝐝𝐢𝐬𝐨𝐧! [𝐒𝐥𝐢𝐩𝐤𝐧𝐨𝐭]}}$
+
+꒰ 💤 ꒱ · <a href="https://github.com/CraigTvcker">@𝐂𝐫𝐚𝐢𝐠𝐓𝐯𝐜𝐤𝐞𝐫</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐂𝐫𝐚𝐢𝐠 𝐓𝐮𝐜𝐤𝐞𝐫! [𝐒𝐨𝐮𝐭𝐡 𝐏𝐚𝐫𝐤]
 
 ☣ <a href="https://github.com/livingforest">@𝐥𝐢𝐯𝐢𝐧𝐠𝐟𝐨𝐫𝐞𝐬𝐭</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐑𝐚𝐥𝐬𝐞𝐢! [𝐃𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞] + 𝐇𝐢𝐥𝐝𝐚! <br>
 [𝐇𝐢𝐥𝐝𝐚 𝐒𝐡𝐨𝐰] <br>
