@@ -455,7 +455,7 @@ $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚�
 
 ꒰ 🍀 ꒱ <a href="https://github.com/futuristic-maniac">@𝐟𝐮𝐭𝐮𝐫𝐢𝐬𝐭𝐢𝐜-𝐦𝐚𝐧𝐢𝐚𝐜</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐍𝐚𝐠𝐢𝐭𝐨 𝐊𝐨𝐦𝐚𝐞𝐝𝐚! [𝐃𝐚𝐧𝐠𝐚𝐧𝐫𝐨𝐧𝐩𝐚]
 
-ᨳ𐔌՞҂ 🍎՞𐦯ᜊ ᶻ 𝗓 𐰁 <a href="https://github.com/Trafalgar">@𝐓𝐫𝐚𝐟𝐚𝐥𝐠𝐚𝐫</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐋𝐚𝐰! [𝐎𝐧𝐞 𝐏𝐢𝐞𝐜𝐞] <br>
+ᨳ𐔌՞҂ 🍎՞𐦯ᜊ ᶻ 𝗓 𐰁 <a href="https://github.com/Gajushi-TsM">@𝐆𝐚𝐣𝐮𝐬𝐡𝐢-𝐓𝐬𝐌</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐓𝐫𝐚𝐟𝐚𝐥𝐠𝐚𝐫 𝐋𝐚𝐰! [𝐎𝐧𝐞 𝐏𝐢𝐞𝐜𝐞] <br>
 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐀𝐧 𝐀𝐱𝐞!
 
 $\text{\color{#2878D0}{🐦‍⬛}}$ <a href="https://github.com/ThatOrangeCatt" style="color: #2878D0;">@𝐓𝐡𝐚𝐭𝐎𝐫𝐚𝐧𝐠𝐞𝐂𝐚𝐭𝐭</a> $\text{\color{#2878D0}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐢𝐦 𝐂𝐚𝐬𝐩𝐞𝐫! [𝐀 𝐃𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐃𝐞𝐚𝐭𝐡]}}$
