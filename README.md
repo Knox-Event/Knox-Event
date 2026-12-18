@@ -285,6 +285,10 @@ $\text{\color{#123D6C}{𝐅𝐚𝐯𝐨𝐮𝐫𝐢𝐭𝐞} \color{#FFD34E}{�
 
 ✮ <a href="https://github.com/RottenPlate">@𝐑𝐨𝐭𝐭𝐞𝐧𝐏𝐥𝐚𝐭𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐖𝐚𝐱𝐰𝐞𝐥𝐥! [𝐃𝐚𝐧𝐝𝐲𝐬 𝐖𝐨𝐫𝐥𝐝]
 
+꒰ 📜📘 ꒱ <a href="https://github.com/Xingqiukisser">@𝐗𝐢𝐧𝐠𝐪𝐢𝐮𝐤𝐢𝐬𝐬𝐞𝐫</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐮𝐬𝐢𝐜 ♪ 𝐂𝐨𝐥𝐝 𝐖𝐞𝐚𝐭𝐡𝐞𝐫 ♪ 𝐁𝐲 𝐆𝐥𝐚𝐬𝐬 𝐁𝐞𝐚𝐜𝐡!
+
+✮ <a href="https://github.com/v0xtekz">@𝐯𝟎𝐱𝐭𝐞𝐤𝐳</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐀𝐦𝐢𝐭𝐲 𝐁𝐥𝐢𝐠𝐡𝐭! [𝐓𝐡𝐞 𝐎𝐰𝐥 𝐇𝐨𝐮𝐬𝐞]
+
 $\text{\color{#B66A49}{⛓}}$ <a href="https://github.com/Flayedrocker">@𝐅𝐥𝐚𝐲𝐞𝐝𝐫𝐨𝐜𝐤𝐞𝐫</a> $\text{\color{#A65B3F}{𝐢𝐬} \color{#B66A49}{𝐊𝐧𝐨𝐱} \color{#C17A54}{𝐄𝐯𝐞𝐧𝐭'}\color{#AD7857}{𝐬} \color{#987052}{𝐊𝐚𝐫𝐥} \color{#80634D}{𝐇𝐞𝐢𝐬𝐞𝐧𝐛𝐞𝐫𝐠!} \color{#695648}{[𝐑𝐞𝐬𝐢𝐝𝐞𝐧𝐭} \color{#51483F}{𝐄𝐯𝐢𝐥} \color{#393936}{𝟖]}}$
 
 $\text{\color{#B9E8F5}{𝐀𝐍𝐃𝐑𝐎𝐈𝐃 〇}}$ <a href="https://github.com/AndroidSentByCyberLife">@𝐀𝐧𝐝𝐫𝐨𝐢𝐝𝐒𝐞𝐧𝐭𝐁𝐲𝐂𝐲𝐛𝐞𝐫𝐋𝐢𝐟𝐞</a> $\text{\color{#B9E8F5}{𝐢𝐬} \color{#A9D9E9}{𝐊𝐧𝐨𝐱} \color{#91C6D9}{𝐄𝐯𝐞𝐧𝐭'}\color{#A0BFCB}{𝐬} \color{#91AEBB}{𝐂𝐨𝐧𝐧𝐨𝐫!} \color{#718F9F}{[𝐃𝐞𝐭𝐫𝐨𝐢𝐭:} \color{#637D8C}{𝐁𝐞𝐜𝐨𝐦𝐞} \color{#526B7A}{𝐇𝐮𝐦𝐚𝐧]}}$
@@ -410,6 +414,9 @@ $\text{\color{#8050A8}{☣}}$ <a href="https://github.com/crazybloxer" style="co
 
 $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚𝐢𝐧𝐭𝐚𝐧𝐠𝐞𝐥</a> $\text{\color{#ffb7ce}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬}}$ $\text{\color{#ffb7ce}{𝐉𝐨𝐞𝐲 𝐉𝐨𝐫𝐝𝐢𝐬𝐨𝐧! [𝐒𝐥𝐢𝐩𝐤𝐧𝐨𝐭]}}$
 
+† <a href="https://github.com/sweetprecision">@𝐬𝐰𝐞𝐞𝐭𝐩𝐫𝐞𝐜𝐢𝐬𝐢𝐨𝐧</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐁𝐥𝐢𝐭𝐳𝐤𝐫𝐢𝐞𝐠!<br>
+[𝐓𝐞𝐚𝐦 𝐅𝐨𝐫𝐭𝐫𝐞𝐬𝐬 𝟐/𝐅𝐫𝐞𝐚𝐤 𝐅𝐨𝐫𝐭𝐫𝐞𝐬𝐬 𝐌𝐨𝐝]
+
 ꒰ 💤 ꒱ · <a href="https://github.com/CraigTvcker">@𝐂𝐫𝐚𝐢𝐠𝐓𝐯𝐜𝐤𝐞𝐫</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐂𝐫𝐚𝐢𝐠 𝐓𝐮𝐜𝐤𝐞𝐫! [𝐒𝐨𝐮𝐭𝐡 𝐏𝐚𝐫𝐤]
 
 ☣ <a href="https://github.com/livingforest">@𝐥𝐢𝐯𝐢𝐧𝐠𝐟𝐨𝐫𝐞𝐬𝐭</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐑𝐚𝐥𝐬𝐞𝐢! [𝐃𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞] + 𝐇𝐢𝐥𝐝𝐚! <br>
@@ -447,6 +454,9 @@ $\text{\color{#ffb7ce}{☣}}$ <a href="https://github.com/faintangel">@𝐟𝐚�
 ☣ <a href="https://github.com/PlanticNurii">@𝐏𝐥𝐚𝐧𝐭𝐢𝐜𝐍𝐮𝐫𝐢𝐢</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐀𝐧𝐝𝐫𝐞𝐰! [𝐁𝐚𝐝 𝐓𝐡𝐢𝐧𝐠𝐬]
 
 ꒰ 🍀 ꒱ <a href="https://github.com/futuristic-maniac">@𝐟𝐮𝐭𝐮𝐫𝐢𝐬𝐭𝐢𝐜-𝐦𝐚𝐧𝐢𝐚𝐜</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐍𝐚𝐠𝐢𝐭𝐨 𝐊𝐨𝐦𝐚𝐞𝐝𝐚! [𝐃𝐚𝐧𝐠𝐚𝐧𝐫𝐨𝐧𝐩𝐚]
+
+ᨳ𐔌՞҂ 🍎՞𐦯ᜊ ᶻ 𝗓 𐰁 <a href="https://github.com/Trafalgar">@𝐓𝐫𝐚𝐟𝐚𝐥𝐠𝐚𝐫</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐋𝐚𝐰! [𝐎𝐧𝐞 𝐏𝐢𝐞𝐜𝐞] <br>
+𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐞𝐚𝐩𝐨𝐧: 𝐀𝐧 𝐀𝐱𝐞!
 
 $\text{\color{#2878D0}{🐦‍⬛}}$ <a href="https://github.com/ThatOrangeCatt" style="color: #2878D0;">@𝐓𝐡𝐚𝐭𝐎𝐫𝐚𝐧𝐠𝐞𝐂𝐚𝐭𝐭</a> $\text{\color{#2878D0}{𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐆𝐫𝐢𝐦 𝐂𝐚𝐬𝐩𝐞𝐫! [𝐀 𝐃𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐃𝐞𝐚𝐭𝐡]}}$
 
@@ -544,6 +554,8 @@ $\text{\color{#F3B300}{†}}$ <a href="https://github.com/lonesomestreet" style=
 
 $\text{\color{#268FE8}{†}}$ <a href="https://github.com/jazzymage" style="color: #268FE8;">@𝐣𝐚𝐳𝐳𝐲𝐦𝐚𝐠𝐞</a> $\text{\color{#268FE8}{𝐢𝐬} \color{#347BCB}{𝐊𝐧𝐨𝐱} \color{#416BAE}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#405D91}{𝐇𝐮𝐧𝐭𝐞𝐫!} \color{#394E76}{[𝐋𝐞𝐟𝐭} \color{#35445F}{𝟒} \color{#303B4B}{𝐃𝐞𝐚𝐝]}}$
 
+꒰ ♡ ꒱ <a href="https://github.com/ivokltz">@𝐢𝐯𝐨𝐤𝐥𝐭𝐳</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐓𝐨𝐦 𝐊𝐚𝐮𝐥𝐢𝐭𝐳! [𝐓𝐨𝐤𝐢𝐨 𝐇𝐨𝐭𝐞𝐥]
+
 U ´꓃ ` U <a href="https://github.com/hoobae">@𝐡𝐨𝐨𝐛𝐚𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐢𝐳𝐢! [𝐀𝐋𝐍𝐒𝐓/𝐙𝐎𝐌𝐒𝐓]
 
 ⸜﹙´ ꒳ ` ﹚⸝ <a href="https://github.com/smith-kingsley">@𝐬𝐦𝐢𝐭𝐡-𝐤𝐢𝐧𝐠𝐬𝐥𝐞𝐲</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐎𝐥𝐥𝐢𝐞 𝐏𝐥𝐢𝐦𝐬𝐨𝐥𝐥𝐬 𝐀𝐧𝐝 𝐑𝐞𝐞𝐜𝐞 𝐒𝐡𝐞𝐚𝐫𝐬𝐦𝐢𝐭𝐡! <br>
@@ -586,6 +598,10 @@ U ´꓃ ` U <a href="https://github.com/hoobae">@𝐡𝐨𝐨𝐛𝐚𝐞</a> �
 ꒰ 🪓 ꒱ <a href="https://github.com/sharpfrostcherv">@𝐬𝐡𝐚𝐫𝐩𝐟𝐫𝐨𝐬𝐭𝐜𝐡𝐞𝐫𝐯</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐯𝐚𝐧! [𝐁𝐚𝐝 𝐓𝐡𝐢𝐧𝐠𝐬]
 
 † <a href="https://github.com/cherrip1e">@𝐜𝐡𝐞𝐫𝐫𝐢𝐩𝟏𝐞</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐈𝐧𝐟𝐞𝐫𝐧𝐮𝐬! [𝐃𝐞𝐚𝐝𝐥𝐨𝐜𝐤]
+
+꒰ 🐍 ꒱ <a href="https://github.com/siIenthiII">@𝐬𝐢𝐈𝐞𝐧𝐭𝐡𝐢𝐈𝐈</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐌𝐚𝐥𝐥𝐨𝐫𝐢𝐧𝐚! [𝐑𝐨𝐛𝐥𝐨𝐱 𝐌𝐲𝐭𝐡]
+
+∧ q ∧ <a href="https://github.com/Kurokaori">@𝐊𝐮𝐫𝐨𝐤𝐚𝐨𝐫𝐢</a> 𝐢𝐬 𝐊𝐧𝐨𝐱 𝐄𝐯𝐞𝐧𝐭'𝐬 𝐓𝐰𝐢𝐬𝐭𝐞𝐝 𝐘𝐚𝐭𝐭𝐚! [𝐃𝐚𝐧𝐝𝐲'𝐬 𝐖𝐨𝐫𝐥𝐝]
 
 $\text{\color{#D94A4A}{꒰ ✦ ꒱}}$ <a href="https://github.com/f1refist">@𝐟𝟏𝐫𝐞𝐟𝐢𝐬𝐭</a> $\text{\color{#D94A4A}{𝐢𝐬} \color{#C75B63}{𝐊𝐧𝐨𝐱} \color{#B66B7C}{𝐄𝐯𝐞𝐧𝐭'𝐬} \color{#987D9B}{𝐏𝐨𝐫𝐭𝐠𝐚𝐬} \color{#718DBB}{𝐃.} \color{#477EBA}{𝐀𝐜𝐞!} \color{#477EBA}{[𝐎𝐧𝐞} \color{#356DAA}{𝐏𝐢𝐞𝐜𝐞]}}$
 
